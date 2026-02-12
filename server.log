@@ -1,0 +1,7 @@
+
+> silent-server-assignment@1.0.0 start
+> node server.js
+
+Server running at http://localhost:3001 
+POST /auth/login
+POST /auth/login

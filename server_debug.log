@@ -1,0 +1,50 @@
+
+> silent-server-assignment@1.0.0 start
+> node server.js
+
+Server running at http://localhost:3001 
+POST /auth/login
+[OTP] Session nohanr generated. OTP: 183455
+POST /auth/login -> 200 (44ms)
+POST /auth/verify-otp
+POST /auth/verify-otp -> 200 (3ms)
+POST /auth/token
+POST /auth/token -> 200 (11ms)
+GET /protected
+GET /protected -> 200 (7ms)
+POST /auth/login
+[OTP] Session 0gzh2 generated. OTP: 995581
+POST /auth/login -> 200 (3ms)
+POST /auth/verify-otp
+POST /auth/verify-otp -> 200 (1ms)
+POST /auth/token
+POST /auth/token -> 200 (1ms)
+GET /protected
+GET /protected -> 200 (2ms)
+POST /auth/login
+[OTP] Session yha2ym generated. OTP: 931991
+POST /auth/login -> 200 (5ms)
+POST /auth/verify-otp
+POST /auth/verify-otp -> 200 (2ms)
+POST /auth/token
+POST /auth/token -> 200 (3ms)
+GET /protected
+GET /protected -> 200 (1ms)
+POST /auth/login
+[OTP] Session uf6m6n generated. OTP: 314347
+POST /auth/login -> 200 (3ms)
+POST /auth/verify-otp
+POST /auth/verify-otp -> 200 (1ms)
+POST /auth/token
+POST /auth/token -> 200 (2ms)
+GET /protected
+GET /protected -> 200 (2ms)
+POST /auth/login
+[OTP] Session w904bb generated. OTP: 318726
+POST /auth/login -> 200 (2ms)
+POST /auth/verify-otp
+POST /auth/verify-otp -> 200 (2ms)
+POST /auth/token
+POST /auth/token -> 200 (4ms)
+GET /protected
+GET /protected -> 200 (2ms)
